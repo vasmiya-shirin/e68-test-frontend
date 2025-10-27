@@ -1,7 +1,8 @@
 import axios from "axios";
+const apiurl=import.meta.env.VITE_API_KEY
 
 const api = axios.create({
-  baseURL: "http://localhost:8000/api/",
+  baseURL: apiurl,
   withCredentials: true, // ✅ separate line, trailing comma allowed
 });
 
