@@ -3,7 +3,7 @@ import "./App.css";
 import Register from "./components/Register";
 import Login from "./components/Login";
 import Admindashboard from "./components/Admindashboard";
-import Commondashboard from "./components/commondashboard";
+import Commondashboard from "./components/Commondashboard";
 import Profile from "./components/Profile";
 import Logout from "./components/Logout";
 
